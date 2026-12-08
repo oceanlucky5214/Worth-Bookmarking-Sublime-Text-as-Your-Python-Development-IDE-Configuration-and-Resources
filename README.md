@@ -1,1 +1,3 @@
-# Worth-Bookmarking-Sublime-Text-as-Your-Python-Development-IDE-Configuration-and-Resources
+If you're looking for a powerful editor or IDE to boost your Python development workflow, Sublime Text is a top choice. While you don’t strictly need an IDE, the right tool can significantly enhance productivity. Sublime Text, when configured smartly, acts as a robust IDE with plugins like Anaconda for Python support. It’s lightweight, fast, and highly customizable, making it a favorite among developers. If you’re considering switching, check out [this guide](http://opensourcehacker.com/2012/05/11/sublime-text-2-tips-for-python-and-web-developers) for setup tips. Share your favorite tools or experiences below!  
+
+*worth bookmarking: Python development tips and tools*
